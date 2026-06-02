@@ -1,14 +1,14 @@
 // src/App.jsx
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Services from "./components/Services";
-import Devices from "./components/Devices";
-import WhyChoose from "./components/WhyChoose";
-import Process from "./components/Process";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
-import WhatsAppWidget from "./components/WhatsAppWidget";
+import Navbar from "./Components/Navbar";
+import Hero from "./Components/Hero";
+import About from "./Components/About";
+import Services from "./Components/Services";
+import Devices from "./Components/Devices";
+import WhyChoose from "./Components/WhyChoose";
+import Process from "./Components/Process";
+import Contact from "./Components/Contact";
+import Footer from "./Components/Footer";
+import WhatsAppWidget from "./Components/WhatsAppWidget";
 
 export default function App() {
   return (
