@@ -29,7 +29,7 @@ export default function Contact() {
           method="POST"
           className="rounded-2xl border border-gray-200 bg-neutral-50 p-6 shadow-sm"
         >
-          <input type="hidden" name="access_key" value="a3e8fe8b-2b17-4b31-83a9-823fe913dd11" />
+          <input type="hidden" name="access_key" value="05082b37-45bd-44a4-813e-6393150c13e0" />
           <div className="grid gap-4">
             <div>
               <label className="text-sm font-medium text-gray-700" htmlFor="name">Full name</label>

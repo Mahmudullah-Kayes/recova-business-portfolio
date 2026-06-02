@@ -28,9 +28,9 @@ export default function Footer() {
           </div>
           <div className="space-y-3 text-sm">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-neutral-400">Contact</p>
-            <p className="text-neutral-300">Dhaka, Bangladesh</p>
-            <p className="text-neutral-300">hello@recovabd.com</p>
-            <p className="text-neutral-300">+880 1XXX-XXXXXX</p>
+            <p className="text-neutral-300">Zinzira Bus Stand, Rani Plaza 2nd Floor., Dhaka, Bangladesh, 1310</p>
+            <p className="text-neutral-300">info.recova@gmail.com</p>
+            <p className="text-neutral-300">+880 1894-265757</p>
           </div>
         </div>
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-neutral-700 pt-6 text-xs text-neutral-400 md:flex-row md:items-center">
